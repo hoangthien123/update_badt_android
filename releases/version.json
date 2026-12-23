@@ -1,11 +1,11 @@
 {
-  "versionName": "1.70",
-  "versionCode": 60,
-  "apkUrl": "https://github.com/hoangthien123/update_badt_android/releases/download/v1.70-60/badt-1.70-60.apk",
-  "sha256": "a5662e268719dac35c8acda7833df22612454fa6157c62b0d1feadaf60854cbb",
+  "versionName": "1.71",
+  "versionCode": 61,
+  "apkUrl": "https://github.com/hoangthien123/update_badt_android/releases/download/v1.71-61/badt-1.71-61.apk",
+  "sha256": "614b7d94dbb439b171eb41e7487a29aca8d4d02e55893ac311e544f4e8d89fad",
   "minSupportedCode": 15,
   "force": true,
   "wifiOnly": false,
-  "notes": "Đang tải bảng cập nhật v1.70, Vui lòng không tắt ứng dụng trong quá trình cập nhật.",
-  "createdAt": "2026-11-13T00:00:00Z"
+  "notes": "Đang tải bảng cập nhật v1.71, Vui lòng không tắt ứng dụng trong quá trình cập nhật.",
+  "createdAt": "2026-12-23T00:00:00Z"
 }
